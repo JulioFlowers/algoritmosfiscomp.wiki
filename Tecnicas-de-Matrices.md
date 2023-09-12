@@ -17,9 +17,9 @@ $$ \begin{pmatrix}
 
 En donde $$U_{11} = a_{11} , U_{12} = a_{12} , U_{13}= a_{13} $$
 y
-$$L_{21} U_{11}= a_{21} \rightarrow 
-l_{21}=\frac{a_{21}}{U11} \rightarrow 
-l_{31} U_{11}= a_{31}$$
+$$L_{21} U_{11}= a_{21}  \land
+l_{21}=\frac{a_{21}}{U11}  \land
+l_{31} U_{11}= a_{31}  \land$$
 
 
 
