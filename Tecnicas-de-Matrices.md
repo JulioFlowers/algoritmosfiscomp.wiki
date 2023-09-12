@@ -1,6 +1,6 @@
 Doolitlle:
 
-$\begin{pmatrix}
+$$ \begin{pmatrix}
     1 &0  &0 \\ 
     l_{21} &1  &0 \\ 
     1_{31}& l_{32} &1 
@@ -13,7 +13,7 @@ $\begin{pmatrix}
             a_{11} &a_{12}  &a_{13} \\ 
             a_{21} &a_{22}  &a_{23} \\ 
             a_{31}& a_{32} &a_{33} 
-            \end{pmatrix} $
+            \end{pmatrix} $$
 
 En donde $U_{11} = a_{11} , U_{12} = a_{12} , U_{13}= a_{13}
 y
